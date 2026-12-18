@@ -6,10 +6,12 @@
 == Preprint
 . [https://arxiv.org/pdf/2611.20058 SWAN-Rx: Efficient and Bandwidth-Scalable Neural Reception for MIMO-OFDM]\n
 Z. Kou and C. Shen, preprint.
-. [https://arxiv.org/abs/2605.15384 Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory]\n 
-S. Dong, Z. Chen, C. Shi, P. Wang, J. Li, and C. Shen, preprint. A preliminary version will appear in /NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents/.
 . [https://arxiv.org/abs/2503.16594 Decision Feedback In-Context Learning for Wireless Symbol Detection]\n
 L. Fan, W. Shen, J. Yang, and C. Shen, preprint.
+
+== 2027
+. [https://arxiv.org/abs/2605.15384 Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory]\n 
+S. Dong, Z. Chen, C. Shi, P. Wang, J. Li, and C. Shen, preprint. /International Conference on Learning Representations (ICLR)/, Apr. 2027. 
 
 == 2026
 . [https://openreview.net/pdf/e07c79fa1c910817cf9d3a6c1b5744a6a259ece5.pdf Skill-Coupled Policy Optimization with Calibrated Group-Wise Advantage Estimation]\n
